@@ -1,3 +1,2 @@
 This project is to demonstrate my skills in HTML.
 
-<a href="https://commons.wikimedia.org/wiki/File:Custom_chocolate_chip_cookie_cake.jpg" target="_blank">"File:Custom chocolate chip cookie cake.jpg"</a> by <a href="https://commons.wikimedia.org/w/index.php?title=User:Brodega&amp;action=edit&amp;redlink=1" target="_blank">James Campbell</a> is licensed under <a href="http://creativecommons.org/licenses/by-sa/4.0" target="_blank">CC BY-SA 4.0</a>
